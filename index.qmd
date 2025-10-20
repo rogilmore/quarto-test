@@ -1,0 +1,6 @@
+---
+title: "index"
+format: html
+---
+
+This is going to be a web page when it grows up.
